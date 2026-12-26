@@ -1,0 +1,22 @@
+{
+  "id": "gami-earnxlm",
+  "name": "earnXLM",
+  "manager": "Gami Labs",
+  "contract": "CC6TRAPQD3NK7THUKWPV5SL2JHKQGNXZVB6S6MVYFSLRWAKEFUWZKZ7J",
+  "reader": "upshift",
+  "total": "The contract adds up three things: the cash it holds, what its strategy contracts report, and an amount for money sent to the manager's wallets. The vault's operator sets that last amount.",
+  "evidence": [
+    {
+      "shows": "The vault's contract on mainnet",
+      "link": "https://stellar.expert/explorer/public/contract/CC6TRAPQD3NK7THUKWPV5SL2JHKQGNXZVB6S6MVYFSLRWAKEFUWZKZ7J"
+    },
+    {
+      "shows": "Audit finding 7.1: the total is reported by the operator, with no way to check it on chain",
+      "link": "https://github.com/upshift-protocol/stellar-upshift-vault-contracts/blob/main/docs/AUDIT.md"
+    },
+    {
+      "shows": "The published code, where update_wallet_deployed lets the operator set the amount",
+      "link": "https://github.com/upshift-protocol/stellar-upshift-vault-contracts/blob/main/contracts/august-vault/src/contract.rs"
+    }
+  ]
+}
