@@ -27,6 +27,10 @@ type Vault struct {
 	Reader   string     `json:"reader"`   // how the checker reads this kind of contract
 	Total    string     `json:"total"`    // where the reported total comes from, in plain words
 	Evidence []Evidence `json:"evidence"` // links that back up Total
+
+	// WalletTokens are the contracts of tokens to look for in the manager's wallets, besides the vault's own
+	// asset. The network cannot list everything a wallet holds, so the checker has to know what to ask for.
+	WalletTokens []string `json:"wallet_tokens,omitempty"`
 }
 
 // Evidence is one link and what a reader will find there.
@@ -128,6 +132,16 @@ func (v Vault) check() error {
 		if u, err := url.Parse(e.Link); err != nil || u.Scheme != "https" || u.Host == "" {
 			add("evidence %d: %q is not an https link", i+1, e.Link)
 		}
+	}
+	asked := map[string]bool{}
+	for _, token := range v.WalletTokens {
+		if err := checkContractAddress(token); err != nil {
+			add("wallet token %q %w", token, err)
+		}
+		if asked[token] {
+			add("wallet token %s is there twice", token)
+		}
+		asked[token] = true
 	}
 	for field, s := range text {
 		if strings.TrimSpace(s) == "" {

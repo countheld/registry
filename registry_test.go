@@ -62,6 +62,8 @@ func TestBadEntriesAreRefused(t *testing.T) {
 		"no manager":           {func(v *Vault) { v.Manager = "" }, "manager is empty"},
 		"total unexplained":    {func(v *Vault) { v.Total = "" }, "total is empty"},
 		"accusing total":       {func(v *Vault) { v.Total = "The money is Missing." }, `says "Missing"`},
+		"mistyped token":       {func(v *Vault) { v.WalletTokens = []string{typo} }, "wrong checksum"},
+		"same token twice":     {func(v *Vault) { v.WalletTokens = []string{contractB, contractB} }, "there twice"},
 		"accusing evidence":    {func(v *Vault) { v.Evidence[0].Shows = "Proof of fraud" }, `says "fraud"`},
 	} {
 		t.Run(name, func(t *testing.T) {

@@ -5,5 +5,6 @@
 - [x] 1.1 The entry format, and a check that refuses bad entries (26 Dec 2026)
 - [x] 1.2 Automatic checks on every change (26 Dec 2026)
 - [x] 1.3 First entries: five, from three kinds of contract (26 Dec 2026)
+- [x] 1.3b Tokens to look for in a manager's wallets (26 Dec 2026)
 - [ ] 1.4 DeFindex vaults, once we have read how their totals are worked out
 - [ ] 1.5 A second look at every entry against the chain

@@ -18,5 +18,10 @@
       "shows": "The published code, where update_wallet_deployed lets the operator set the amount",
       "link": "https://github.com/upshift-protocol/stellar-upshift-vault-contracts/blob/main/contracts/august-vault/src/contract.rs"
     }
+  ],
+  "wallet_tokens": [
+    "CBW5332J2RUTSOIUESSNBNLESPEIEUG6G4LOQOAM6IP3ANORCMN5CPQB",
+    "CCIMELDVXPSNVYLMZB3YA7X52IIETA63PLHBVQJGQW3WSGEKHUC3EAPC",
+    "CAHPZLEH6O6WJPICJAVRLCTYCAYDN52F4SM6IX3XJKWYSAASSHGZEZBO"
   ]
 }
