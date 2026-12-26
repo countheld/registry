@@ -1,0 +1,18 @@
+{
+  "id": "untangled-usdyc",
+  "name": "USDyc",
+  "manager": "Untangled Finance",
+  "contract": "CDDDLSQAR6EVIBFU6KMHA6WLIZJ5PDPXKJCEADD6YJ3HJ3S775XHVEE4",
+  "reader": "untangled",
+  "total": "The contract stores the total as one number. Its set_total_assets function changes that number.",
+  "evidence": [
+    {
+      "shows": "The vault's contract on mainnet, with set_total_assets among its functions",
+      "link": "https://stellar.expert/explorer/public/contract/CDDDLSQAR6EVIBFU6KMHA6WLIZJ5PDPXKJCEADD6YJ3HJ3S775XHVEE4"
+    },
+    {
+      "shows": "DefiLlama reading the vault's total from this contract",
+      "link": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/untangled-curator/index.js"
+    }
+  ]
+}
