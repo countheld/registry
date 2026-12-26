@@ -1,0 +1,18 @@
+{
+  "id": "defa-invoice-pools",
+  "name": "DeFa invoice pools",
+  "manager": "InvoiceMate",
+  "contract": "CDVVH3KWXWLVUO5OLLBBZSCZICV46PDKYA2G2HYBTWH4A6EJWTBRIXRK",
+  "reader": "defa",
+  "total": "One contract keeps a running count for all the loan pools. The pools it allows report each loan and repayment to it. This contract does not hold the money.",
+  "evidence": [
+    {
+      "shows": "The counting contract on mainnet, with record_disbursement and record_repayment among its functions",
+      "link": "https://stellar.expert/explorer/public/contract/CDVVH3KWXWLVUO5OLLBBZSCZICV46PDKYA2G2HYBTWH4A6EJWTBRIXRK"
+    },
+    {
+      "shows": "DefiLlama reading the pools' total from this contract",
+      "link": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/defa/index.js"
+    }
+  ]
+}
