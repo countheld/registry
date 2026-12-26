@@ -44,6 +44,7 @@ var readers = map[string]bool{
 	"upshift":   true, // vaults running Upshift's Stellar vault code
 	"untangled": true, // Untangled's curator vault
 	"defa":      true, // the contract that adds up DeFa's loan pools
+	"defindex":  true, // a DeFindex vault
 }
 
 var (

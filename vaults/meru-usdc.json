@@ -1,0 +1,22 @@
+{
+  "id": "meru-usdc",
+  "name": "Meru USDC",
+  "manager": "Meru, built on DeFindex",
+  "contract": "CCA2ZJP5BVRXYTQH4FAGHCAUMRYCXVC4CRYC2NXHWMR7TIVX36U7F5HR",
+  "reader": "defindex",
+  "total": "The contract adds up the cash it holds and what each of its strategy contracts says it holds for the vault, less fees. In the published code, nobody types the total in. The strategies lend the money through Blend pools, whose own books can be read.",
+  "evidence": [
+    {
+      "shows": "The vault's contract on mainnet. Its name on chain includes \"Meru\"",
+      "link": "https://stellar.expert/explorer/public/contract/CCA2ZJP5BVRXYTQH4FAGHCAUMRYCXVC4CRYC2NXHWMR7TIVX36U7F5HR"
+    },
+    {
+      "shows": "The published code that adds up the total",
+      "link": "https://github.com/paltalabs/defindex/blob/a0fcabfae38f1c7b0c9c2f10ff51d225f8edc2f1/apps/contracts/vault/src/funds.rs"
+    },
+    {
+      "shows": "The Blend pool that holds most of the money",
+      "link": "https://stellar.expert/explorer/public/contract/CAJJZSGMMM3PD7N33TAPHGBUGTB43OC73HVIK2L2G6BNGGGYOSSYBXBD"
+    }
+  ]
+}
