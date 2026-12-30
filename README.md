@@ -7,7 +7,7 @@
 ![Status](https://img.shields.io/badge/status-early%2C%20not%20audited-orange)
 [![Licence](https://img.shields.io/badge/licence-MIT-lightgrey)](LICENSE)
 
-**Built for Stellar.** **[See the live page](https://countheld.github.io/site/)** · **Documentation:** [What gets listed](#what-gets-listed) · [An entry](#an-entry) · [Check the list](#check-the-list) · [Correct something](#something-wrong) · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md)
+**Built for Stellar.** **[See the live page](https://countheld.github.io/site/)** · **Documentation:** [What gets listed](#what-gets-listed) · [An entry](#an-entry) · [Check the list](#check-the-list) · [Correct something](#something-wrong) · [Limits](#what-it-cannot-tell-you) · [How it works](ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md)
 
 A public list of Stellar vaults, and where each vault's total comes from.
 
@@ -68,6 +68,17 @@ It refuses an entry with a wrong address, no evidence, a repeated contract, or w
 
 Open an issue or a pull request with a link that shows the right answer. This is open to everyone, including the
 companies listed.
+
+## What it cannot tell you
+
+- **It is not every vault.** A vault that is not listed has not been judged in any way.
+- **An entry is about one version of the code.** The checker says when the vault's own code has changed. It does not
+  say when a strategy the vault uses has changed.
+- **A link to published code does not prove** that the contract on mainnet was built from it.
+- **The test checks an entry's form, not its truth.** Someone has to open the links and read them.
+- **Only listed tokens are looked for** in a manager's wallets, besides the vault's own.
+- **A page on a block explorer can change** how it looks or what it shows. A link to a file names its commit.
+- **It is not advice.** Being listed is not a warning, and it is not a recommendation.
 
 ## Licence
 
