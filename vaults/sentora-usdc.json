@@ -11,7 +11,7 @@
       "link": "https://stellar.expert/explorer/public/contract/CALFCZ4TY2CLHDHNJWCZX6JKYGUPV7P3GNQ3UVABXNE5JCV2E774APUM"
     },
     {
-      "shows": "Audit finding 7.1: the total is reported by the operator, with no way to check it on chain",
+      "shows": "Audit finding 7.1: the operator reports part of the total with no way to check it on chain. The audit marks it partly solved and accepts the rest",
       "link": "https://github.com/upshift-protocol/stellar-upshift-vault-contracts/blob/main/docs/AUDIT.md"
     },
     {

@@ -8,4 +8,4 @@
 - [x] 1.3b Tokens to look for in a manager's wallets (26 Dec 2026)
 - [x] 1.4 The two largest DeFindex vaults (26 Dec 2026)
 - [ ] 1.6 The smaller DeFindex vaults
-- [ ] 1.5 A second look at every entry against the chain
+- [x] 1.5 A second look at every entry against the chain (30 Dec 2026)
