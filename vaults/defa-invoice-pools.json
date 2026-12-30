@@ -5,7 +5,7 @@
   "contract": "CDVVH3KWXWLVUO5OLLBBZSCZICV46PDKYA2G2HYBTWH4A6EJWTBRIXRK",
   "reader": "defa",
   "code": "c52393a20f9409fb7e30e38c801b259a15cbc4f9f8229950cf2eb01505cb1203",
-  "total": "One contract keeps a running count for all the loan pools. The pools it allows report each loan and repayment to it. This contract does not hold the money.",
+  "total": "One contract keeps a running count for all the loan pools. The pools it allows report each loan and repayment to it. This contract does not hold the money: the pools send it to borrowers. Each pool also names a treasury account, which its code says insurance is paid in from. The checker does not count that account, because a pool does not record the lent money as kept there.",
   "evidence": [
     {
       "shows": "The counting contract on mainnet, with record_disbursement and record_repayment among its functions",
@@ -14,6 +14,10 @@
     {
       "shows": "DefiLlama reading the pools' total from this contract",
       "link": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/4f4cf29e4970938f4e5fec799987657553811da3/projects/defa/index.js"
+    },
+    {
+      "shows": "One of the pools. Its history shows it being set up with a borrower and the treasury account GBUM...DBPA, a lender putting in 120.19 USDC, the pool paying the loan out, and the borrower paying it back. Its interface says insurance is paid in from an admin or treasury account",
+      "link": "https://stellar.expert/explorer/public/contract/CABMTSGVZXCEB2MF7QUC5QQHH3LI3HX7VXBTIVE2Q5EFYAXZ2BF2O5TQ"
     }
   ]
 }
