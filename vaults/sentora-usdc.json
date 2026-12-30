@@ -13,11 +13,11 @@
     },
     {
       "shows": "Audit finding 7.1: the operator reports part of the total with no way to check it on chain. The audit marks it partly solved and accepts the rest",
-      "link": "https://github.com/upshift-protocol/stellar-upshift-vault-contracts/blob/main/docs/AUDIT.md"
+      "link": "https://github.com/upshift-protocol/stellar-upshift-vault-contracts/blob/bb04f5341a16f65d3f5f546e7e3b8715ce57664e/docs/AUDIT.md"
     },
     {
       "shows": "The published code, where update_wallet_deployed lets the operator set the amount",
-      "link": "https://github.com/upshift-protocol/stellar-upshift-vault-contracts/blob/main/contracts/august-vault/src/contract.rs"
+      "link": "https://github.com/upshift-protocol/stellar-upshift-vault-contracts/blob/33a02f4d17de27d899ca5686e5bb77250222c501/contracts/august-vault/src/contract.rs"
     }
   ]
 }

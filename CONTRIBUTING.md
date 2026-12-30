@@ -11,7 +11,8 @@ Thanks for helping. Adding one vault is a good first change.
 1. Copy a file in `vaults/` and name it after the vault's `id`.
 2. Put the contract's code hash in `code`. It is the "Hash" on the contract's page at stellar.expert.
 3. Say in one or two plain sentences where its reported total comes from, as that code works it out.
-4. Add a link for every claim you make.
+4. Add a link for every claim you make. A link to a file on GitHub names the commit, not a branch: press `y` on the
+   file's page to get that address. The evidence then stays as you read it.
 5. Run `go test ./...`.
 
 If the vault needs a new kind of `reader`, open an issue first. The checker has to support it.

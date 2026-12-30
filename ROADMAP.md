@@ -10,3 +10,4 @@
 - [ ] 1.6 The smaller DeFindex vaults
 - [x] 1.5 A second look at every entry against the chain (30 Dec 2026)
 - [x] 1.7 The code each entry was written against (30 Dec 2026)
+- [x] 1.8 Links to a file name the exact version read, so the evidence cannot change under an entry (30 Dec 2026)
