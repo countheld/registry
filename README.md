@@ -1,4 +1,13 @@
-# Countheld registry
+# Countheld registry: where each Stellar vault's total comes from
+
+[![Built for Stellar](https://img.shields.io/badge/built%20for-Stellar-000000?logo=stellar&logoColor=white)](https://stellar.org)
+[![Soroban](https://img.shields.io/badge/reads-Soroban%20vaults-7B61FF)](https://developers.stellar.org/docs/build/smart-contracts/overview)
+[![CI](https://github.com/countheld/registry/actions/workflows/ci.yml/badge.svg)](https://github.com/countheld/registry/actions/workflows/ci.yml)
+![Network](https://img.shields.io/badge/network-Stellar%20mainnet%2C%20read%20only-blue)
+![Status](https://img.shields.io/badge/status-early%2C%20not%20audited-orange)
+[![Licence](https://img.shields.io/badge/licence-MIT-lightgrey)](LICENSE)
+
+**Built for Stellar.** **Documentation:** [What gets listed](#what-gets-listed) · [An entry](#an-entry) · [Check the list](#check-the-list) · [Correct something](#something-wrong) · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md)
 
 A public list of Stellar vaults, and where each vault's total comes from.
 
