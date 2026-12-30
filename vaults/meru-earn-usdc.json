@@ -4,6 +4,7 @@
   "manager": "Meru, built on DeFindex",
   "contract": "CB2THYH3SMWJQJUIDTZ6IJU5GJHIIBVBI4SI5NCNBG6BPQJL6UJSWGKE",
   "reader": "defindex",
+  "code": "ae3409a4090bc087b86b4e9b444d2b8017ccd97b90b069d44d005ab9f8e1468b",
   "total": "The contract adds up the cash it holds and what each of its strategy contracts says it holds for the vault, less fees. In the published code, nobody types the total in. Most of the money is lent through Blend pools, whose own books can be read. Two of the strategies can instead put money into Upshift vaults (earnUSDC and Sentora USDC), where an operator sets part of the total. They held almost nothing on 30 December 2026.",
   "evidence": [
     {

@@ -9,3 +9,4 @@
 - [x] 1.4 The two largest DeFindex vaults (26 Dec 2026)
 - [ ] 1.6 The smaller DeFindex vaults
 - [x] 1.5 A second look at every entry against the chain (30 Dec 2026)
+- [x] 1.7 The code each entry was written against (30 Dec 2026)

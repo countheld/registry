@@ -9,9 +9,10 @@ Thanks for helping. Adding one vault is a good first change.
 ## Add a vault
 
 1. Copy a file in `vaults/` and name it after the vault's `id`.
-2. Say in one or two plain sentences where its reported total comes from.
-3. Add a link for every claim you make.
-4. Run `go test ./...`.
+2. Put the contract's code hash in `code`. It is the "Hash" on the contract's page at stellar.expert.
+3. Say in one or two plain sentences where its reported total comes from, as that code works it out.
+4. Add a link for every claim you make.
+5. Run `go test ./...`.
 
 If the vault needs a new kind of `reader`, open an issue first. The checker has to support it.
 

@@ -16,6 +16,7 @@ const (
 func good() Vault {
 	return Vault{
 		ID: "good", Name: "Good", Manager: "Someone", Contract: contractA, Reader: "upshift",
+		Code:     strings.Repeat("a1", 32),
 		Total:    "The contract adds it up.",
 		Evidence: []Evidence{{Shows: "The code", Link: "https://example.com/code"}},
 	}
@@ -54,6 +55,9 @@ func TestBadEntriesAreRefused(t *testing.T) {
 		"empty address":        {func(v *Vault) { v.Contract = "" }, "not a Stellar address"},
 		"wallet, not a vault":  {func(v *Vault) { v.Contract = account }, "not a contract address"},
 		"unknown reader":       {func(v *Vault) { v.Reader = "guess" }, "not one the checker knows"},
+		"no code":              {func(v *Vault) { v.Code = "" }, "code hash"},
+		"short code":           {func(v *Vault) { v.Code = v.Code[1:] }, "code hash"},
+		"code in capitals":     {func(v *Vault) { v.Code = strings.ToUpper(v.Code) }, "code hash"},
 		"no evidence":          {func(v *Vault) { v.Evidence = nil }, "evidence is needed"},
 		"link is not https":    {func(v *Vault) { v.Evidence[0].Link = "http://example.com" }, "not an https link"},
 		"link has no site":     {func(v *Vault) { v.Evidence[0].Link = "https://" }, "not an https link"},

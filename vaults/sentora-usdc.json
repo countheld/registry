@@ -4,6 +4,7 @@
   "manager": "Sentora",
   "contract": "CALFCZ4TY2CLHDHNJWCZX6JKYGUPV7P3GNQ3UVABXNE5JCV2E774APUM",
   "reader": "upshift",
+  "code": "3bd05dfa2bf65299d359e86a4672a45900e8c5768d9f056ad8da5ccd779bcd12",
   "total": "The contract adds up three things: the cash it holds, what its strategy contracts report, and an amount for money sent to the manager's wallets. The vault's operator sets that last amount.",
   "evidence": [
     {

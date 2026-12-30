@@ -25,6 +25,7 @@ type Vault struct {
 	Manager  string     `json:"manager"`
 	Contract string     `json:"contract"`
 	Reader   string     `json:"reader"`   // how the checker reads this kind of contract
+	Code     string     `json:"code"`     // hash of the code the contract ran when this entry was written
 	Total    string     `json:"total"`    // where the reported total comes from, in plain words
 	Evidence []Evidence `json:"evidence"` // links that back up Total
 
@@ -48,7 +49,8 @@ var readers = map[string]bool{
 }
 
 var (
-	idPattern = regexp.MustCompile(`^[a-z0-9]+(-[a-z0-9]+)*$`)
+	idPattern   = regexp.MustCompile(`^[a-z0-9]+(-[a-z0-9]+)*$`)
+	codePattern = regexp.MustCompile(`^[0-9a-f]{64}$`)
 	// We say what is not shown. We do not accuse anyone.
 	accusing = regexp.MustCompile(`(?i)\b(missing|fake|fraud\w*|scam\w*|stolen|steal\w*|ponzi|lie[sd]?|lying)\b`)
 )
@@ -124,6 +126,9 @@ func (v Vault) check() error {
 	}
 	if !readers[v.Reader] {
 		add("reader %q is not one the checker knows", v.Reader)
+	}
+	if !codePattern.MatchString(v.Code) {
+		add("code %q must be the contract's code hash: 64 of 0-9 and a-f", v.Code)
 	}
 	if len(v.Evidence) == 0 {
 		add("evidence is needed: add at least one link")

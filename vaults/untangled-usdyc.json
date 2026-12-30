@@ -4,6 +4,7 @@
   "manager": "Untangled Finance",
   "contract": "CDDDLSQAR6EVIBFU6KMHA6WLIZJ5PDPXKJCEADD6YJ3HJ3S775XHVEE4",
   "reader": "untangled",
+  "code": "62e8089edc7842fffb1bf6394a40b25238f721ea1d4d113311984047acbd4ab1",
   "total": "The contract stores the total as one number. Its set_total_assets function changes that number.",
   "evidence": [
     {

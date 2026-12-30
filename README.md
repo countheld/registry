@@ -39,12 +39,16 @@ One file per vault, in [`vaults/`](vaults/):
   "manager": "Example Labs",
   "contract": "C...",
   "reader": "upshift",
+  "code": "64 letters and numbers",
   "total": "One or two plain sentences on where the reported total comes from.",
   "evidence": [
     { "shows": "What the link shows", "link": "https://..." }
   ]
 }
 ```
+
+`code` is the hash of the code the contract ran when the entry was written. A contract can be given new code, and the
+words in `total` may then stop being true. When the two differ, the checker and the live page say so.
 
 A manager's wallet can hold other tokens too. The network cannot list everything a wallet holds, so an entry may add
 `wallet_tokens`: the contracts of tokens to look for. The checker reads the amounts itself.

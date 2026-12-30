@@ -4,6 +4,7 @@
   "manager": "Gami Labs",
   "contract": "CCL3WITWFFXIHV2I52ECV5DPIEOFSTU3PBPR53ILPLF2IP5KHECXRUTY",
   "reader": "upshift",
+  "code": "4b3d9f6b09f7127b0ce81b0ce9d8428f3f960e4e3ce13c11c1cbb446cccc9e73",
   "total": "The contract adds up three things: the cash it holds, what its strategy contracts report, and an amount for money sent to the manager's wallets. The vault's operator sets that last amount.",
   "evidence": [
     {

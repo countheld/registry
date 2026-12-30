@@ -4,6 +4,7 @@
   "manager": "InvoiceMate",
   "contract": "CDVVH3KWXWLVUO5OLLBBZSCZICV46PDKYA2G2HYBTWH4A6EJWTBRIXRK",
   "reader": "defa",
+  "code": "c52393a20f9409fb7e30e38c801b259a15cbc4f9f8229950cf2eb01505cb1203",
   "total": "One contract keeps a running count for all the loan pools. The pools it allows report each loan and repayment to it. This contract does not hold the money.",
   "evidence": [
     {
