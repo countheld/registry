@@ -57,6 +57,10 @@ Name every token those wallets hold, whether or not it flatters the manager. Two
 which are not money behind it, and the XLM an account keeps to pay fees. An account's balances are on any block
 explorer. A token that is a contract of its own shows up in what the wallet has done.
 
+Where the wallets then sent money is often the next question. `sent_on` answers it as far as public records did on
+one day: `read` is that day, and each of `lines` is one plain sentence with its link. The transfers behind the sums go
+in [`evidence/`](evidence/). Nothing is counted from them: sending money somewhere does not show that it is there.
+
 Wallet addresses are not kept here. The checker reads them from the vault's own contract, so nobody has to guess who
 owns a wallet.
 

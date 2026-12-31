@@ -13,6 +13,7 @@ import (
 	"path"
 	"regexp"
 	"strings"
+	"time"
 )
 
 //go:embed vaults
@@ -32,6 +33,16 @@ type Vault struct {
 	// WalletTokens are the contracts of tokens to look for in the manager's wallets, besides the vault's own
 	// asset. The network cannot list everything a wallet holds, so the checker has to know what to ask for.
 	WalletTokens []string `json:"wallet_tokens,omitempty"`
+
+	// SentOn says where the manager's wallets sent money, as far as public records showed on one day. It is for
+	// readers: nothing is counted from it.
+	SentOn *SentOn `json:"sent_on,omitempty"`
+}
+
+// SentOn is one reading of the records of the manager's wallets.
+type SentOn struct {
+	Read  string     `json:"read"`  // the day the records were read, as 2026-12-31
+	Lines []Evidence `json:"lines"` // each thing they showed, with a link
 }
 
 // Evidence is one link and what a reader will find there.
@@ -133,11 +144,23 @@ func (v Vault) check() error {
 	if len(v.Evidence) == 0 {
 		add("evidence is needed: add at least one link")
 	}
-	for i, e := range v.Evidence {
-		text[fmt.Sprintf("evidence %d shows", i+1)] = e.Shows
-		if u, err := url.Parse(e.Link); err != nil || u.Scheme != "https" || u.Host == "" {
-			add("evidence %d: %q is not an https link", i+1, e.Link)
+	links := func(kind string, list []Evidence) {
+		for i, e := range list {
+			text[fmt.Sprintf("%s %d shows", kind, i+1)] = e.Shows
+			if u, err := url.Parse(e.Link); err != nil || u.Scheme != "https" || u.Host == "" {
+				add("%s %d: %q is not an https link", kind, i+1, e.Link)
+			}
 		}
+	}
+	links("evidence", v.Evidence)
+	if n := v.SentOn; n != nil {
+		if _, err := time.Parse(time.DateOnly, n.Read); err != nil {
+			add("sent_on read %q must be the day it was read, as 2026-12-31", n.Read)
+		}
+		if len(n.Lines) == 0 {
+			add("sent_on needs at least one line")
+		}
+		links("sent_on line", n.Lines)
 	}
 	asked := map[string]bool{}
 	for _, token := range v.WalletTokens {

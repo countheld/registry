@@ -129,3 +129,28 @@ func TestEveryProblemIsReported(t *testing.T) {
 		t.Errorf("want both files named, got %v", err)
 	}
 }
+
+// A note about transfers names the day it was read, and links each thing it says.
+func TestNotesOnTransfersAreChecked(t *testing.T) {
+	note := func() *SentOn {
+		return &SentOn{Read: "2026-12-31", Lines: []Evidence{{Shows: "Where it went", Link: "https://example.com/tx"}}}
+	}
+	v := good()
+	v.SentOn = note()
+	if got, err := Load(fstest.MapFS{"good.json": file(t, v)}); err != nil || got[0].SentOn == nil {
+		t.Fatalf("a good note was refused: %v", err)
+	}
+	for want, change := range map[string]func(*SentOn){
+		"the day it was read": func(n *SentOn) { n.Read = "31 December" },
+		"at least one line":   func(n *SentOn) { n.Lines = nil },
+		"not an https link":   func(n *SentOn) { n.Lines[0].Link = "" },
+		"is empty":            func(n *SentOn) { n.Lines[0].Shows = " " },
+		"the chain shows":     func(n *SentOn) { n.Lines[0].Shows = "The money is missing" },
+	} {
+		v.SentOn = note()
+		change(v.SentOn)
+		if _, err := Load(fstest.MapFS{"good.json": file(t, v)}); err == nil || !strings.Contains(err.Error(), want) {
+			t.Errorf("%s: got %v", want, err)
+		}
+	}
+}

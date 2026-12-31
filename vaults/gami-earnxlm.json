@@ -22,5 +22,26 @@
   ],
   "wallet_tokens": [
     "CCL3WITWFFXIHV2I52ECV5DPIEOFSTU3PBPR53ILPLF2IP5KHECXRUTY"
-  ]
+  ],
+  "sent_on": {
+    "read": "2026-12-31",
+    "lines": [
+      {
+        "shows": "27,500,000 XLM went to the account GDJ4JZ...GGQBJK from 30 June to 3 December 2026. That account also takes in money from many other accounts and pays into HOT Protocol's bridge",
+        "link": "https://stellar.expert/explorer/public/account/GDJ4JZXZELZD737NVFORH4PSSQDWFDZTKW3AIDKHYQG23ZXBPDGGQBJK"
+      },
+      {
+        "shows": "3,499,650 XLM came to the wallet from HOT Protocol's bridge contract on 17 July 2026",
+        "link": "https://stellar.expert/explorer/public/tx/c3b599d98f2fac073cf5765fdddbe87db41240b580b17ccb3bbc2d15a070cece"
+      },
+      {
+        "shows": "HOT Protocol's published code names the Stellar bridge contract used here as its own",
+        "link": "https://cdn.jsdelivr.net/npm/@hot-labs/omni-sdk@2.25.5/build/bridge-stellar/index.js"
+      },
+      {
+        "shows": "Every one of these transfers, with its transaction",
+        "link": "https://github.com/countheld/registry/blob/04827281c79c0d83da500e7f81bff3792c96eea4/evidence/gami-earnxlm-transfers.csv"
+      }
+    ]
+  }
 }
