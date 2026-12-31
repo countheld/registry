@@ -53,6 +53,10 @@ words in `total` may then stop being true. When the two differ, the checker and 
 A manager's wallet can hold other tokens too. The network cannot list everything a wallet holds, so an entry may add
 `wallet_tokens`: the contracts of tokens to look for. The checker reads the amounts itself.
 
+Name every token those wallets hold, whether or not it flatters the manager. Two are left out: the vault's own shares,
+which are not money behind it, and the XLM an account keeps to pay fees. An account's balances are on any block
+explorer. A token that is a contract of its own shows up in what the wallet has done.
+
 Wallet addresses are not kept here. The checker reads them from the vault's own contract, so nobody has to guess who
 owns a wallet.
 
