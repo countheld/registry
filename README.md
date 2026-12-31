@@ -55,7 +55,8 @@ A manager's wallet can hold other tokens too. The network cannot list everything
 
 Name every token those wallets hold, whether or not it flatters the manager. Two are left out: the vault's own shares,
 which are not money behind it, and the XLM an account keeps to pay fees. An account's balances are on any block
-explorer. A token that is a contract of its own shows up in what the wallet has done.
+explorer. A token that is a contract of its own is not there. It shows up in what the wallet has done, or only in the
+history of whoever made it for the wallet, so look through the accounts the wallet pays too.
 
 Where the wallets then sent money is often the next question. `sent_on` answers it as far as public records did on
 one day: `read` is that day, and each of `lines` is one plain sentence with its link. The transfers behind the sums go

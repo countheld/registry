@@ -27,26 +27,31 @@
     "CCAGYWKMABMPRNTIUHZMHSKLAJF372SUXN4R5VCNFP3C7JBVOQUHDXVK",
     "CDHIBKKS53XQAMIDVL7SZLPM2DEHH3OCO7SU6IE3OW65LESYF5K5ABMU",
     "CBI7UCH5KGSVQRO5H4SUCZUTZABCITZLRHQQZTWL2TK4RZ72TAR6IHRV",
-    "CAQPNK37HP3BVDNYNYJ7USCFCLXO4S7K75VSLF54BD25APTHSM5COT5L"
+    "CAQPNK37HP3BVDNYNYJ7USCFCLXO4S7K75VSLF54BD25APTHSM5COT5L",
+    "CC64WBDGS6QQP22QTTIACYIXT3WF7BBQEYOQPLTP7GTKYY7PZ74QYGSL"
   ],
   "sent_on": {
     "read": "2026-12-31",
     "lines": [
       {
+        "shows": "21,800,000 USDC went to the account GAZ4HC...L4CWIK from 2 September to 16 December 2026. Within three days of each payment, that account made new deJTRSY or deJAAA tokens for the wallet: 11,162,190 deJTRSY and 9,650,499 deJAAA in all",
+        "link": "https://stellar.expert/explorer/public/account/GAZ4HCTWWUAMVV5RXMUARAO3CGJYA77DTKPOXF45BOXSOG6CJ2L4CWIK"
+      },
+      {
+        "shows": "The wallet sent 8,500,000 deJTRSY back to that account, and 8,870,394 USDC came back from it",
+        "link": "https://github.com/countheld/registry/blob/969815ad79398721d9fed0ea1e1e3b076f4e523f/evidence/gami-earnusdc-transfers.csv"
+      },
+      {
+        "shows": "8,200,000 USDC went to the account GC4HZL...ZEEXRK from 9 to 13 November 2026. In the same days that account sent the wallet 7,922,394 USPC, and sent the 8,200,000 USDC on through Circle's bridge to the Ethereum address 0xeb7649d8e528c84224ccf9e1406494a79e0e57ef",
+        "link": "https://stellar.expert/explorer/public/account/GC4HZLBZGBHZOT6T4BYVV2Z3K3B42NBX2OJ3E4HBTFYHDGSER5ZEEXRK"
+      },
+      {
         "shows": "9,100,010 USDC went from the wallet through Circle's bridge to the Ethereum address 0xdbb329d78e913eed86b43e136aec86558abe3d8d, from 1 to 16 December 2026",
         "link": "https://stellar.expert/explorer/public/tx/292fcf1b3065eb3bb8567efb256b35e20b4a008cc09020d5b1e5929bed329c2c"
       },
       {
-        "shows": "8,200,000 USDC went to the account GC4HZL...ZEEXRK from 9 to 13 November 2026, which sent the same amount through Circle's bridge to the Ethereum address 0xeb7649d8e528c84224ccf9e1406494a79e0e57ef",
-        "link": "https://stellar.expert/explorer/public/account/GC4HZLBZGBHZOT6T4BYVV2Z3K3B42NBX2OJ3E4HBTFYHDGSER5ZEEXRK"
-      },
-      {
-        "shows": "Circle lists the Stellar contract used for the two sends to Ethereum as its own bridge",
-        "link": "https://developers.circle.com/cctp/references/stellar-contracts"
-      },
-      {
-        "shows": "21,800,000 USDC went to the account GAZ4HC...L4CWIK from 2 September to 16 December 2026, and 8,870,394 USDC came back from it",
-        "link": "https://stellar.expert/explorer/public/account/GAZ4HCTWWUAMVV5RXMUARAO3CGJYA77DTKPOXF45BOXSOG6CJ2L4CWIK"
+        "shows": "7,438,898 savUSD, a token whose issuer gives the website avantprotocol.com, was made for the wallet from 1 to 16 December 2026. The records read here do not show what was paid for it",
+        "link": "https://stellar.expert/explorer/public/asset/savUSD-GBCSESJONU4FJGIRC4UTDHQFE43IL4U4I4HP5JKPKAJVNMQO76672MJJ"
       },
       {
         "shows": "11,500,016 USDC went to the account GDJ4JZ...GGQBJK from 3 June to 7 December 2026. That account also takes in money from many other accounts and pays into HOT Protocol's bridge",
@@ -57,12 +62,16 @@
         "link": "https://stellar.expert/explorer/public/contract/CCLWL5NYSV2WJQ3VBU44AMDHEVKEPA45N2QP2LL62O3JVKPGWWAQUVAG"
       },
       {
+        "shows": "Circle lists the Stellar contract used for the sends to Ethereum as its own bridge",
+        "link": "https://developers.circle.com/cctp/references/stellar-contracts"
+      },
+      {
         "shows": "HOT Protocol's published code names the Stellar bridge contract used here as its own",
         "link": "https://cdn.jsdelivr.net/npm/@hot-labs/omni-sdk@2.25.5/build/bridge-stellar/index.js"
       },
       {
-        "shows": "Every one of these transfers, with its transaction",
-        "link": "https://github.com/countheld/registry/blob/04827281c79c0d83da500e7f81bff3792c96eea4/evidence/gami-earnusdc-transfers.csv"
+        "shows": "Every one of these movements, with its transaction",
+        "link": "https://github.com/countheld/registry/blob/969815ad79398721d9fed0ea1e1e3b076f4e523f/evidence/gami-earnusdc-transfers.csv"
       }
     ]
   }
