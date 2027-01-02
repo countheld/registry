@@ -1,0 +1,35 @@
+{
+  "id": "troqpay-everyday",
+  "name": "TroqPay Everyday",
+  "manager": "TroqPay, built on DeFindex",
+  "contract": "CDEYEYTNIYV7IDCBD26L5NCHZUFKWRVXAWZUJGRTUU56XUBEVZWD7PHB",
+  "reader": "defindex",
+  "code": "ae3409a4090bc087b86b4e9b444d2b8017ccd97b90b069d44d005ab9f8e1468b",
+  "total": "The contract adds up the cash it holds and what each of its strategy contracts says it holds for the vault, less fees. In the published code, nobody types the total in. On 2 January 2027 all of it was lent through a Blend pool whose own books can be read. Two of its strategies can instead put money into Upshift vaults (earnUSDC and Sentora USDC), where an operator sets part of the total. Both held nothing and were paused that day.",
+  "evidence": [
+    {
+      "shows": "TroqPay's site, which offers people yield on dollars and shows DeFindex among what it is built on. It does not print the address",
+      "link": "https://troqpay.com/"
+    },
+    {
+      "shows": "The vault's contract on mainnet. Its name on chain includes \"TroqPay\", which whoever creates a vault chooses",
+      "link": "https://stellar.expert/explorer/public/contract/CDEYEYTNIYV7IDCBD26L5NCHZUFKWRVXAWZUJGRTUU56XUBEVZWD7PHB"
+    },
+    {
+      "shows": "The published code that adds up the total",
+      "link": "https://github.com/paltalabs/defindex/blob/a0fcabfae38f1c7b0c9c2f10ff51d225f8edc2f1/apps/contracts/vault/src/funds.rs"
+    },
+    {
+      "shows": "A strategy of this vault whose settings name Upshift and the earnUSDC vault",
+      "link": "https://stellar.expert/explorer/public/contract/CDQFR3Q26OMCETNAS3XMV4NHWS2TUDTB5SOYZNCI3GVU5J5GOJEFYGMD"
+    },
+    {
+      "shows": "A strategy of this vault whose settings name Upshift and the Sentora USDC vault",
+      "link": "https://stellar.expert/explorer/public/contract/CDVA4UOZKJ7BL2DOJ27MJ7ENXYEUXW4FQGRT4UMRYGUAMTDWDFQ3R6ZI"
+    },
+    {
+      "shows": "The Blend pool that held the money",
+      "link": "https://stellar.expert/explorer/public/contract/CBAKAZUEJBAFA2DCGBRS2WKJT3FNIMJBHTFL76AY7XMAVEINQNNIQWAO"
+    }
+  ]
+}

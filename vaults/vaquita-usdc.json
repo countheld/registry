@@ -1,0 +1,23 @@
+{
+  "id": "vaquita-usdc",
+  "name": "Vaquita USDC",
+  "manager": "Vaquita, built on DeFindex",
+  "contract": "CB2U6PWS225PXWOAYGFIAWXYJBQHBWBQHEPC6NU2M257DKBRLBGMUPUZ",
+  "reader": "defindex",
+  "code": "ae3409a4090bc087b86b4e9b444d2b8017ccd97b90b069d44d005ab9f8e1468b",
+  "total": "The contract adds up the cash it holds and what each of its strategy contracts says it holds for the vault, less fees. In the published code, nobody types the total in. The strategies lend the money through Blend pools, whose own books can be read.",
+  "evidence": [
+    {
+      "shows": "Vaquita's own record of its mainnet contracts, which names this address as its DeFindex vault",
+      "link": "https://github.com/vaquita-labs/stellar/blob/8b8b04dbc640e5a4e295e96ee5e63b49c3361644/docs/deliverables/3.2-mainnet-deployment-and-live-yields.md"
+    },
+    {
+      "shows": "The vault's contract on mainnet. Its name on chain includes \"VaquitaUsdc\", which whoever creates a vault chooses",
+      "link": "https://stellar.expert/explorer/public/contract/CB2U6PWS225PXWOAYGFIAWXYJBQHBWBQHEPC6NU2M257DKBRLBGMUPUZ"
+    },
+    {
+      "shows": "The published code that adds up the total",
+      "link": "https://github.com/paltalabs/defindex/blob/a0fcabfae38f1c7b0c9c2f10ff51d225f8edc2f1/apps/contracts/vault/src/funds.rs"
+    }
+  ]
+}

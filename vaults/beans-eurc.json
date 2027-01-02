@@ -1,0 +1,31 @@
+{
+  "id": "beans-eurc",
+  "name": "Beans EURC",
+  "manager": "Beans, built on DeFindex",
+  "contract": "CAIZ3NMNPEN5SQISJV7PD2YY6NI6DIPFA4PCRUBOGDE4I7A3DXDLK5OI",
+  "reader": "defindex",
+  "code": "ae3409a4090bc087b86b4e9b444d2b8017ccd97b90b069d44d005ab9f8e1468b",
+  "total": "The contract adds up the cash it holds and what each of its strategy contracts says it holds for the vault, less fees. In the published code, nobody types the total in. The strategies lend the money through Blend pools, whose own books can be read.",
+  "evidence": [
+    {
+      "shows": "Beans's own site, which says Beans Earn takes USDC and EURC and is run through DeFindex. It does not print the address",
+      "link": "https://www.beansapp.com/"
+    },
+    {
+      "shows": "DeFindex says Beans offers its users yield through DeFindex",
+      "link": "https://www.defindex.io/blog/beans-case-study"
+    },
+    {
+      "shows": "DeFindex's public list of vaults, which includes this address",
+      "link": "https://api.defindex.io/vault/discover?network=mainnet"
+    },
+    {
+      "shows": "The vault's contract on mainnet. Its name on chain includes \"BeansEurcVault\", which whoever creates a vault chooses",
+      "link": "https://stellar.expert/explorer/public/contract/CAIZ3NMNPEN5SQISJV7PD2YY6NI6DIPFA4PCRUBOGDE4I7A3DXDLK5OI"
+    },
+    {
+      "shows": "The published code that adds up the total",
+      "link": "https://github.com/paltalabs/defindex/blob/a0fcabfae38f1c7b0c9c2f10ff51d225f8edc2f1/apps/contracts/vault/src/funds.rs"
+    }
+  ]
+}

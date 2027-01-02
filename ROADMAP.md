@@ -17,3 +17,4 @@
 - [x] 1.12 Saying where Gami's linked wallets sent money, with every transfer listed (31 Dec 2026)
 - [x] 1.13 Adding deJAAA, which was missed, and saying what came back to the wallets (31 Dec 2026)
 - [x] 1.14 Listing USDC for earnXLM, whose wallet is paid rewards in it (31 Dec 2026)
+- [x] 1.15 Adding five DeFindex vaults that name who offers them: Beans (USDC and EURC), Soroswap, Vaquita and TroqPay (2 Jan 2027)
