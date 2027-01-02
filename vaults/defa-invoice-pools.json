@@ -16,7 +16,7 @@
       "link": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/4f4cf29e4970938f4e5fec799987657553811da3/projects/defa/index.js"
     },
     {
-      "shows": "One of the pools. Its history shows it being set up with a borrower and the treasury account GBUM...DBPA, a lender putting in 120.19 USDC, the pool paying the loan out, and the borrower paying it back. Its interface says insurance is paid in from an admin or treasury account",
+      "shows": "One of the pools. Its history shows it being set up with a borrower and the treasury account GBUM...DBPA, a lender putting in 120.19 USDC, the pool paying the loan out, and the borrower paying 120 USDC back. Its interface says insurance is paid in from an admin or treasury account",
       "link": "https://stellar.expert/explorer/public/contract/CABMTSGVZXCEB2MF7QUC5QQHH3LI3HX7VXBTIVE2Q5EFYAXZ2BF2O5TQ"
     }
   ]
