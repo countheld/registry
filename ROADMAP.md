@@ -18,3 +18,4 @@
 - [x] 1.13 Adding deJAAA, which was missed, and saying what came back to the wallets (31 Dec 2026)
 - [x] 1.14 Listing USDC for earnXLM, whose wallet is paid rewards in it (31 Dec 2026)
 - [x] 1.15 Adding five DeFindex vaults that name who offers them: Beans (USDC and EURC), Soroswap, Vaquita and TroqPay (2 Jan 2027)
+- [x] 1.16 Correcting how soon new tokens followed each of Gami's payments: within four days, not three (2 Jan 2027)
