@@ -20,3 +20,4 @@
 - [x] 1.15 Adding five DeFindex vaults that name who offers them: Beans (USDC and EURC), Soroswap, Vaquita and TroqPay (2 Jan 2027)
 - [x] 1.16 Correcting how soon new tokens followed each of Gami's payments: within four days, not three (2 Jan 2027)
 - [x] 1.17 Saying how much the borrower in DeFa's example pool has paid back (2 Jan 2027)
+- [x] 1.18 Saying in the README why a separate, sourced list is needed (2 Jan 2027)

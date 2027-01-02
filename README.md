@@ -9,15 +9,34 @@
 ![Status](https://img.shields.io/badge/status-early%2C%20not%20audited-orange)
 [![Licence](https://img.shields.io/badge/licence-MIT-lightgrey)](LICENSE)
 
-**Built for Stellar.** **[See the live page](https://countheld.github.io/site/)** · **Documentation:** [What gets listed](#what-gets-listed) · [An entry](#an-entry) · [Check the list](#check-the-list) · [Correct something](#something-wrong) · [Limits](#what-it-cannot-tell-you) · [How it works](ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md)
+**Built for Stellar.** **[See the live page](https://countheld.github.io/site/)** · **Documentation:** [Why this exists](#why-this-exists) · [What gets listed](#what-gets-listed) · [An entry](#an-entry) · [Check the list](#check-the-list) · [Correct something](#something-wrong) · [Limits](#what-it-cannot-tell-you) · [How it works](ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md)
 
 A public list of Stellar vaults, and where each vault's total comes from.
 
-People put money in a vault and a manager invests it. The vault then shows a total. Sometimes the contract works that
-total out itself. Sometimes a person sets part of it. From the outside, both look the same.
+## Why this exists
 
-This list says which is which, with a link for every claim. The checker reads this list to compare what a vault
-reports with what the chain shows.
+People put money in a vault and a manager invests it. The vault then shows a total. Sometimes the contract works that
+total out itself. Sometimes a person sets part or all of it. From the outside, both look the same.
+
+A program can read a balance, but it cannot tell from a total alone how that total was made. Someone has to read the
+code and the public records, write down what they show and link to it, so that others can open the links and disagree.
+That is this list. It says for each vault:
+
+- which contract to read, and how;
+- where its total comes from, in plain words, with links;
+- which version of the code those words were written about;
+- which other tokens to look for in its wallets.
+
+Keeping this apart from the program that does the reading means anyone can correct a statement, or add a vault of a
+kind the checker already reads, with a change to one entry.
+
+## The three parts
+
+| Repository | What it does |
+|---|---|
+| **registry** (this one) | says which vaults to read, and where each one's total comes from |
+| [checker](https://github.com/countheld/checker) | reads each vault on Stellar and works out what can be seen |
+| [site](https://github.com/countheld/site) | publishes the results once a day as a [web page](https://countheld.github.io/site/) |
 
 ## Who it is for
 
@@ -86,7 +105,8 @@ companies listed.
 - **An entry is about one version of the code.** The checker says when the vault's own code has changed. It does not
   say when a strategy the vault uses has changed.
 - **A link to published code does not prove** that the contract on mainnet was built from it.
-- **The test checks an entry's form, not its truth.** Someone has to open the links and read them.
+- **The test checks an entry's form, not its truth.** A link that is there is not proof that it shows what the entry
+  says. Someone has to open it and read it.
 - **Only listed tokens are looked for** in a manager's wallets, besides the vault's own.
 - **A page on a block explorer can change** how it looks or what it shows. A link to a file names its commit.
 - **It is not advice.** Being listed is not a warning, and it is not a recommendation.
